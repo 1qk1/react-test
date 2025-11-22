@@ -1,0 +1,27 @@
+.editPanel {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 300px;
+  background-color: #fff;
+  z-index: 1001;
+  padding: 25px 15px;
+
+  display: flex;
+  flex-direction: column;
+
+  input {
+    margin-bottom: 1rem;
+  }
+}
+
+.input-error {
+  border: 1px solid red;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.8em;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}

@@ -1,0 +1,51 @@
+.customNode {
+  padding: 10px;
+  border: 1px solid #222138;
+  border-radius: 3px;
+  background: #fff;
+  font-size: 12px;
+  width: 150px;
+  text-align: center;
+  position: relative;
+
+}
+
+.panelContent {
+
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translate(-50%, 100%);
+  width: 100%;
+
+  input {
+    width: 90%;
+  }
+
+}
+
+// Start, Service, Decision and End).
+
+.startNode,
+.startNode .panelContent {
+  background-color: #81f2bf;
+  border: 1px solid #33aa89;
+}
+
+.serviceNode,
+.serviceNode .panelContent {
+  background-color: #93dbeb;
+  border: 1px solid #2a92b1;
+}
+
+.decisionNode,
+.decisionNode .panelContent {
+  background-color: #fff3cd;
+  border: 1px solid #c8ab52;
+}
+
+.endNode,
+.endNode .panelContent {
+  background-color: #f8d7da;
+  border: 1px solid #cd4e5b;
+}

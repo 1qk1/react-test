@@ -1,0 +1,41 @@
+.addNodePanelWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: white;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  z-index: 1000;
+
+  button {
+    border: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: block;
+    width: 100%;
+    cursor: pointer;
+  }
+
+  .startNodeButton {
+    background-color: #81f2bf;
+  }
+
+  .serviceNodeButton {
+    background-color: #93dbeb;
+  }
+
+  .decisionNodeButton {
+    background-color: #fff3cd;
+  }
+
+  .endNodeButton {
+    background-color: #f8d7da;
+  }
+
+  .exportWorkflowButton {
+    background-color: #d1ecf1;
+    margin-top: 10px;
+    border-top: 1px solid #ccc;
+  }
+}
